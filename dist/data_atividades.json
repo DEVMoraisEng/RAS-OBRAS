@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T21:08:23",
+  "geradoEm": "2026-12-03T21:33:32",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -14,6 +14,50 @@
     "João Marcos"
   ],
   "atividades": [
+    {
+      "id": "42bc5ab5-32d3-81e9-a8d8-ef7382ce452e",
+      "nome": "Verificar e repassar prazos de pedido de fornecedores para semana de natal e ano novo",
+      "setor": "João Marcos",
+      "responsavel": "João Marcos",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-03",
+      "obs": "",
+      "origem": "Coparticipacao › RAS Obras › Guilherme"
+    },
+    {
+      "id": "42bc5ab5-32d3-8155-ac7a-f7091cb14196",
+      "nome": "Verificar e repassar prazos de pedido de fornecedores para semana de natal e ano novo",
+      "setor": "João Vitor",
+      "responsavel": "João Vitor",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-03",
+      "obs": "",
+      "origem": "Coparticipacao › RAS Obras › Guilherme"
+    },
+    {
+      "id": "42bc5ab5-32d3-8158-ad4b-fbd344a009f8",
+      "nome": "Verificar e repassar prazos de pedido de fornecedores para semana de natal e ano novo",
+      "setor": "Isaac",
+      "responsavel": "Isaac",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-03",
+      "obs": "",
+      "origem": "Coparticipacao › RAS Obras › Guilherme"
+    },
+    {
+      "id": "42bc5ab5-32d3-81ce-bd45-c77389c4ce82",
+      "nome": "Verificar e repassar prazos de pedido de fornecedores para semana de natal e ano novo",
+      "setor": "Guilherme",
+      "responsavel": "Guilherme",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-03",
+      "obs": "",
+      "origem": ""
+    },
     {
       "id": "41ac5ab5-32d3-818c-ae60-df9dd4d9edc5",
       "nome": "Conferir sobre demora na instalação dos padrões e caixas de hidrometro. Olhar no acompanhamento dos estagiários para ver as que estão em aberto",
