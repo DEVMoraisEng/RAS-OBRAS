@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T20:53:45",
+  "geradoEm": "2026-12-03T21:08:23",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -20,7 +20,7 @@
       "setor": "João Vitor",
       "responsavel": "João Vitor",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-03",
       "obs": "",
       "origem": ""
@@ -32,7 +32,7 @@
       "responsavel": "João Vitor",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-03",
+      "semana": "2026-12-10",
       "obs": "",
       "origem": ""
     },
@@ -42,7 +42,7 @@
       "setor": "João Vitor",
       "responsavel": "João Vitor",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-03",
       "obs": "",
       "origem": ""
