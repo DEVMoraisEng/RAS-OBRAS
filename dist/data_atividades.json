@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T21:33:32",
+  "geradoEm": "2026-12-04T03:07:21",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -98,7 +98,7 @@
       "responsavel": "Isaac",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-11-26",
+      "semana": "2026-12-03",
       "obs": "",
       "origem": "Enviada de › RAS Líderes › Diretoria › João Vitor"
     },
@@ -494,7 +494,7 @@
       "responsavel": "Isaac",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-11-26",
+      "semana": "2026-12-03",
       "obs": "Concreto estrutural (viga, pilares, lajes, estacas) - Brita 0 e Areia Grossa\n\nContrapiso sarrafeado - Brita 0 e Areia Grossa\n\nContrapiso desempenado - Brita 0 e Areia média\n\nReboco - Areia fina\n\nArgamassa de assentamento - Areia média",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -505,7 +505,7 @@
       "responsavel": "Guilherme",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-11-26",
+      "semana": "2026-12-03",
       "obs": "1º definir tipo de areia e brita por uso OK\n2º conferir o volume \n3º definir traço - verificar melhor traço",
       "origem": ""
     },
@@ -516,7 +516,7 @@
       "responsavel": "João Vitor",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-11-26",
+      "semana": "2026-12-03",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -527,7 +527,7 @@
       "responsavel": "João Marcos",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-11-26",
+      "semana": "2026-12-03",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
