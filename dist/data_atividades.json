@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T12:54:06",
+  "geradoEm": "2026-12-08T21:32:38",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -14,6 +14,17 @@
     "João Marcos"
   ],
   "atividades": [
+    {
+      "id": "430c5ab5-32d3-8115-a4bc-e99f845e5ee0",
+      "nome": "Orientação sobre fotos em aditivos em geral (Paula)",
+      "setor": "João Vitor",
+      "responsavel": "João Vitor",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-03",
+      "obs": "",
+      "origem": ""
+    },
     {
       "id": "42bc5ab5-32d3-81e9-a8d8-ef7382ce452e",
       "nome": "Verificar e repassar prazos de pedido de fornecedores para semana de natal e ano novo",

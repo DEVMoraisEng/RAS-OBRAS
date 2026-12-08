@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T12:54:06",
+  "geradoEm": "2026-12-08T21:32:38",
   "statusOptions": [
     "Projeto Em Andamento",
     "Projeto Finalizado",
@@ -18,7 +18,7 @@
       "cidade": "Senador Canedo",
       "setor": "FLORENCA",
       "mes": "Dezembro/2026",
-      "status": "Nova Inclusão",
+      "status": "Demanda Finalizada",
       "previsao": "2026-12-07",
       "liberada": "Sim",
       "obs": ""
@@ -29,7 +29,7 @@
       "cidade": "Senador Canedo",
       "setor": "FLORENCA",
       "mes": "Dezembro/2026",
-      "status": "Nova Inclusão",
+      "status": "Demanda Finalizada",
       "previsao": "2026-12-07",
       "liberada": "Sim",
       "obs": ""
@@ -40,7 +40,7 @@
       "cidade": "Senador Canedo",
       "setor": "FLORENCA",
       "mes": "Dezembro/2026",
-      "status": "Nova Inclusão",
+      "status": "Demanda Finalizada",
       "previsao": "2026-12-01",
       "liberada": "Sim",
       "obs": ""
@@ -54,17 +54,6 @@
       "status": "Demanda Finalizada",
       "previsao": "2027-01-04",
       "liberada": "NÃO",
-      "obs": ""
-    },
-    {
-      "id": "421c5ab5-32d3-8163-b89e-d4886d5cfc01",
-      "nome": "FL 29 QD 38 LT 12",
-      "cidade": "Senador Canedo",
-      "setor": "FLORENCA",
-      "mes": "Dezembro/2026",
-      "status": "Nova Inclusão",
-      "previsao": "2026-12-01",
-      "liberada": "Sim",
       "obs": ""
     },
     {
@@ -139,7 +128,7 @@
       "cidade": "Senador Canedo",
       "setor": "Terrabela",
       "mes": "Novembro/2026",
-      "status": "Projeto Finalizado",
+      "status": "Demanda Finalizada",
       "previsao": "2026-12-01",
       "liberada": "NÃO",
       "obs": ""
@@ -150,7 +139,7 @@
       "cidade": "Senador Canedo",
       "setor": "Terrabela",
       "mes": "Novembro/2026",
-      "status": "Projeto Finalizado",
+      "status": "Demanda Finalizada",
       "previsao": "2026-12-01",
       "liberada": "NÃO",
       "obs": ""
@@ -161,7 +150,7 @@
       "cidade": "Senador Canedo",
       "setor": "Terrabela",
       "mes": "Novembro/2026",
-      "status": "Projeto Finalizado",
+      "status": "Demanda Finalizada",
       "previsao": "2026-12-01",
       "liberada": "NÃO",
       "obs": ""
@@ -182,7 +171,7 @@
       "nome": "MACEIO QD 129 LT 71C",
       "cidade": "Goiânia",
       "setor": "Petropolis",
-      "mes": "Novembro/2026",
+      "mes": "Dezembro/2026",
       "status": "Projeto Em Andamento",
       "previsao": "2026-12-20",
       "liberada": "NÃO",
@@ -193,7 +182,7 @@
       "nome": "MACEIO QD 129 LT 71B",
       "cidade": "Goiânia",
       "setor": "Petropolis",
-      "mes": "Novembro/2026",
+      "mes": "Dezembro/2026",
       "status": "Projeto Em Andamento",
       "previsao": "2026-12-01",
       "liberada": "NÃO",
@@ -204,8 +193,8 @@
       "nome": "MACEIO QD 129 LT 71A",
       "cidade": "Goiânia",
       "setor": "Petropolis",
-      "mes": "Novembro/2026",
-      "status": "Projeto Finalizado",
+      "mes": "Dezembro/2026",
+      "status": "Demanda Finalizada",
       "previsao": "2026-12-01",
       "liberada": "NÃO",
       "obs": "ESTUDOS - FINALIZADO"
