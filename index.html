@@ -71,6 +71,9 @@ main.wrap{padding:40px 22px 60px}
 .hint-prev{color:var(--muted);font-size:12.5px;line-height:1.5;margin:-4px 0 12px}
 
 /* ===== relatório table ===== */
+/* 13/12: tabela larga rola dentro do .tbl-rol, sem esticar a página no celular (mesmo padrão da RAS-SEMANAL) */
+.tbl-rol{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;max-width:100%}
+.tbl-rol .tbl{min-width:600px}
 .tbl{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .tbl th{background:var(--navy);color:#fff;font-size:11px;letter-spacing:.5px;text-transform:uppercase;text-align:center;padding:11px 10px;font-weight:700}
 .tbl th:first-child,.tbl td:first-child{text-align:left}
@@ -756,11 +759,11 @@ function renderRelatorio(){
   });
   const tp = tTo?Math.round(tCo/tTo*100):0;
   const table = `<div class="sec-title">Por responsável · semana atual</div>
-    <table class="tbl"><thead><tr>
+    <div class="tbl-rol"><table class="tbl"><thead><tr>
       <th>Responsável</th><th>Em aberto</th><th>Em andamento</th><th>Alta em aberto</th><th>Concluídas</th><th>Total</th><th>% concluído</th>
     </tr></thead><tbody>${body}
     <tr class="total"><td>Total</td><td>${tAb}</td><td>${tEa}</td><td>${tAlt}</td><td>${tCo}</td><td>${tTo}</td><td>${tp}%</td></tr>
-    </tbody></table>`;
+    </tbody></table></div>`;
 
   /* ---------- SEMANA ANTERIOR: só as concluídas ---------- */
   const concAnt = [];
@@ -776,9 +779,9 @@ function renderRelatorio(){
     : `<tr class="empty-row"><td colspan="3">Nenhuma atividade concluída registrada na semana anterior.</td></tr>`;
   const prev = `<div class="sec-title">Concluídas na semana anterior · ${fmtBR(ANT)} <span class="wlabel" style="font-weight:600">${concAnt.length} concluída${concAnt.length===1?"":"s"}</span></div>
     <p class="hint-prev">Somente as atividades <b>concluídas</b> na semana de ${fmtBR(ANT)}. As que não foram concluídas não aparecem aqui — elas já passaram sozinhas para a semana atual com o status <b>“Continuidade da Semana Anterior”</b>.</p>
-    <table class="tbl"><thead><tr>
+    <div class="tbl-rol"><table class="tbl"><thead><tr>
       <th>Atividade concluída</th><th>Departamento</th><th>Responsável</th>
-    </tr></thead><tbody>${antBody}</tbody></table>`;
+    </tr></thead><tbody>${antBody}</tbody></table></div>`;
 
   document.getElementById("relatorio").innerHTML = cards + table + prev;
 }
