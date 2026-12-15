@@ -1,13 +1,8 @@
 name: RAS Obras - rollover semanal + atualizar dados
 
 on:
-  schedule:
-    # 02:17 UTC de quinta = 23:17 (horário de Brasília) de QUARTA.
-    # A semana da RAS Obras vira na QUINTA: a rotina roda na noite de quarta e
-    # joga as pendências para a quinta que começa no dia seguinte.
-    # (Minuto quebrado de propósito: o GitHub atrasa as agendas marcadas em
-    # cima da hora cheia.)
-    - cron: "17 2 * * 4"
+  # 15/12/2026: a virada de semana passou para o banco (PORTAL-API, virada de semana pelo portal_grava).
+  # Este robô gravava direto no Notion e não roda mais sozinho; fica só o botão manual, como estepe.
   workflow_dispatch: {}   # também pode rodar manualmente pelo GitHub
 
 jobs:
