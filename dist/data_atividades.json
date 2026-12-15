@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T12:55:01",
+  "geradoEm": "2026-12-15T10:37:03",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -14,6 +14,50 @@
     "João Marcos"
   ],
   "atividades": [
+    {
+      "id": "436c5ab5-32d3-81b9-a906-e21c8ee21adc",
+      "nome": "Verificar a possibilidade de colocar apenas 6 vigotas de 14cm nos projetos padrão na região da garagem",
+      "setor": "João Vitor",
+      "responsavel": "João Vitor",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-10",
+      "obs": "",
+      "origem": "Coparticipacao › RAS Obras › João Marcos"
+    },
+    {
+      "id": "436c5ab5-32d3-8120-bbf5-dad7361c0983",
+      "nome": "Verificar a possibilidade de colocar apenas 6 vigotas de 14cm nos projetos padrão na região da garagem",
+      "setor": "Isaac",
+      "responsavel": "Isaac",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-10",
+      "obs": "",
+      "origem": "Coparticipacao › RAS Obras › João Marcos"
+    },
+    {
+      "id": "436c5ab5-32d3-8188-b8ec-e487599da082",
+      "nome": "Verificar a possibilidade de colocar apenas 6 vigotas de 14cm nos projetos padrão na região da garagem",
+      "setor": "Guilherme",
+      "responsavel": "Guilherme",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-10",
+      "obs": "",
+      "origem": "Coparticipacao › RAS Obras › João Marcos"
+    },
+    {
+      "id": "436c5ab5-32d3-8126-ad0b-d54f53813394",
+      "nome": "Verificar a possibilidade de colocar apenas 6 vigotas de 14cm nos projetos padrão na região da garagem",
+      "setor": "João Marcos",
+      "responsavel": "João Marcos",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-10",
+      "obs": "",
+      "origem": ""
+    },
     {
       "id": "430c5ab5-32d3-8115-a4bc-e99f845e5ee0",
       "nome": "Orientação sobre fotos em aditivos em geral (Paula)",
