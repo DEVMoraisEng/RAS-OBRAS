@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T19:26:20",
+  "geradoEm": "2026-12-17T15:47:50",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -20,8 +20,8 @@
       "setor": "João Vitor",
       "responsavel": "João Vitor",
       "prioridade": "Média",
-      "status": "A Fazer",
-      "semana": "2026-12-10",
+      "status": "Continuidade da Semana Anterior",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › João Marcos"
     },
@@ -31,8 +31,8 @@
       "setor": "Isaac",
       "responsavel": "Isaac",
       "prioridade": "Média",
-      "status": "A Fazer",
-      "semana": "2026-12-10",
+      "status": "Continuidade da Semana Anterior",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › João Marcos"
     },
@@ -42,8 +42,8 @@
       "setor": "Guilherme",
       "responsavel": "Guilherme",
       "prioridade": "Média",
-      "status": "A Fazer",
-      "semana": "2026-12-10",
+      "status": "Continuidade da Semana Anterior",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › João Marcos"
     },
@@ -53,8 +53,8 @@
       "setor": "João Marcos",
       "responsavel": "João Marcos",
       "prioridade": "Média",
-      "status": "A Fazer",
-      "semana": "2026-12-10",
+      "status": "Continuidade da Semana Anterior",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": ""
     },
@@ -65,7 +65,7 @@
       "responsavel": "João Vitor",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": ""
     },
@@ -76,7 +76,7 @@
       "responsavel": "João Marcos",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -87,7 +87,7 @@
       "responsavel": "João Vitor",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -98,7 +98,7 @@
       "responsavel": "Isaac",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -109,7 +109,7 @@
       "responsavel": "Guilherme",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": ""
     },
@@ -131,7 +131,7 @@
       "responsavel": "João Vitor",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": ""
     },
@@ -153,7 +153,7 @@
       "responsavel": "Isaac",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Enviada de › RAS Líderes › Diretoria › João Vitor"
     },
@@ -219,7 +219,7 @@
       "responsavel": "João Marcos",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -230,7 +230,7 @@
       "responsavel": "João Vitor",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -241,7 +241,7 @@
       "responsavel": "Isaac",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -252,7 +252,7 @@
       "responsavel": "Guilherme",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": ""
     },
@@ -549,7 +549,7 @@
       "responsavel": "Isaac",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "Concreto estrutural (viga, pilares, lajes, estacas) - Brita 0 e Areia Grossa\n\nContrapiso sarrafeado - Brita 0 e Areia Grossa\n\nContrapiso desempenado - Brita 0 e Areia média\n\nReboco - Areia fina\n\nArgamassa de assentamento - Areia média",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -560,7 +560,7 @@
       "responsavel": "Guilherme",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "1º definir tipo de areia e brita por uso OK\n2º conferir o volume \n3º definir traço - verificar melhor traço",
       "origem": ""
     },
@@ -571,7 +571,7 @@
       "responsavel": "João Vitor",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
@@ -582,7 +582,7 @@
       "responsavel": "João Marcos",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-10",
+      "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
