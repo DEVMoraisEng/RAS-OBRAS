@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T15:47:50",
+  "geradoEm": "2026-12-18T15:44:21",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -15,12 +15,56 @@
   ],
   "atividades": [
     {
+      "id": "439c5ab5-32d3-81ab-8d1a-d422a927ece6",
+      "nome": "Programar medição de obra para a semana entre natal e ano novo.",
+      "setor": "João Marcos",
+      "responsavel": "João Marcos",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-24",
+      "obs": "",
+      "origem": "Coparticipacao › RAS Obras › Guilherme"
+    },
+    {
+      "id": "439c5ab5-32d3-81e4-beee-ca9a0897c4b1",
+      "nome": "Programar medição de obra para a semana entre natal e ano novo.",
+      "setor": "Isaac",
+      "responsavel": "Isaac",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-24",
+      "obs": "",
+      "origem": "Coparticipacao › RAS Obras › Guilherme"
+    },
+    {
+      "id": "439c5ab5-32d3-810f-9026-e43df091400c",
+      "nome": "Programar medição de obra para a semana entre natal e ano novo.",
+      "setor": "Guilherme",
+      "responsavel": "Guilherme",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-24",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "439c5ab5-32d3-81d1-89a5-c204fdf34ce8",
+      "nome": "Ajustar projeto de cobertura externa - colocar apenas 6 vigotas na garagem.",
+      "setor": "Guilherme",
+      "responsavel": "Guilherme",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-24",
+      "obs": "",
+      "origem": ""
+    },
+    {
       "id": "436c5ab5-32d3-81b9-a906-e21c8ee21adc",
       "nome": "Verificar a possibilidade de colocar apenas 6 vigotas de 14cm nos projetos padrão na região da garagem",
       "setor": "João Vitor",
       "responsavel": "João Vitor",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › João Marcos"
@@ -31,7 +75,7 @@
       "setor": "Isaac",
       "responsavel": "Isaac",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › João Marcos"
@@ -42,7 +86,7 @@
       "setor": "Guilherme",
       "responsavel": "Guilherme",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › João Marcos"
@@ -53,7 +97,7 @@
       "setor": "João Marcos",
       "responsavel": "João Marcos",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-17",
       "obs": "",
       "origem": ""
@@ -75,7 +119,7 @@
       "setor": "João Marcos",
       "responsavel": "João Marcos",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
@@ -86,7 +130,7 @@
       "setor": "João Vitor",
       "responsavel": "João Vitor",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
@@ -97,7 +141,7 @@
       "setor": "Isaac",
       "responsavel": "Isaac",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-17",
       "obs": "",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
@@ -108,7 +152,7 @@
       "setor": "Guilherme",
       "responsavel": "Guilherme",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-12-17",
       "obs": "",
       "origem": ""
@@ -217,10 +261,10 @@
       "nome": "Colocar o cronograma de obras no portal e atrelar às medições semanais",
       "setor": "João Marcos",
       "responsavel": "João Marcos",
-      "prioridade": "Média",
+      "prioridade": "Alta",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-17",
-      "obs": "",
+      "semana": "2026-12-24",
+      "obs": "Conferir se está de acordo e sugerir melhorias",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
     {
@@ -228,10 +272,10 @@
       "nome": "Colocar o cronograma de obras no portal e atrelar às medições semanais",
       "setor": "João Vitor",
       "responsavel": "João Vitor",
-      "prioridade": "Média",
+      "prioridade": "Alta",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-17",
-      "obs": "",
+      "semana": "2026-12-24",
+      "obs": "Conferir se está de acordo e sugerir melhorias",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
     {
@@ -239,10 +283,10 @@
       "nome": "Colocar o cronograma de obras no portal e atrelar às medições semanais",
       "setor": "Isaac",
       "responsavel": "Isaac",
-      "prioridade": "Média",
+      "prioridade": "Alta",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-17",
-      "obs": "",
+      "semana": "2026-12-24",
+      "obs": "Conferir se está de acordo e sugerir melhorias",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
     {
@@ -250,10 +294,10 @@
       "nome": "Colocar o cronograma de obras no portal e atrelar às medições semanais",
       "setor": "Guilherme",
       "responsavel": "Guilherme",
-      "prioridade": "Média",
+      "prioridade": "Alta",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-17",
-      "obs": "",
+      "semana": "2026-12-24",
+      "obs": "Conferir se está de acordo e sugerir melhorias",
       "origem": ""
     },
     {
@@ -549,8 +593,8 @@
       "responsavel": "Isaac",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-17",
-      "obs": "Concreto estrutural (viga, pilares, lajes, estacas) - Brita 0 e Areia Grossa\n\nContrapiso sarrafeado - Brita 0 e Areia Grossa\n\nContrapiso desempenado - Brita 0 e Areia média\n\nReboco - Areia fina\n\nArgamassa de assentamento - Areia média",
+      "semana": "2026-12-24",
+      "obs": "1º definir tipo de areia e brita por uso OK\n2º conferir o volume e traço nas concretagem de baldrame, pilares e laje (um por mestre)",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
     {
@@ -560,8 +604,8 @@
       "responsavel": "Guilherme",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-17",
-      "obs": "1º definir tipo de areia e brita por uso OK\n2º conferir o volume \n3º definir traço - verificar melhor traço",
+      "semana": "2026-12-24",
+      "obs": "1º definir tipo de areia e brita por uso OK\n2º conferir o volume e traço nas concretagem de baldrame, pilares e laje (um por mestre)",
       "origem": ""
     },
     {
@@ -571,8 +615,8 @@
       "responsavel": "João Vitor",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-17",
-      "obs": "",
+      "semana": "2026-12-24",
+      "obs": "1º definir tipo de areia e brita por uso OK\n2º conferir o volume e traço nas concretagem de baldrame, pilares e laje (um por mestre)",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
     {
@@ -582,8 +626,8 @@
       "responsavel": "João Marcos",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-17",
-      "obs": "",
+      "semana": "2026-12-24",
+      "obs": "1º definir tipo de areia e brita por uso OK\n2º conferir o volume e traço nas concretagem de baldrame, pilares e laje (um por mestre)",
       "origem": "Coparticipacao › RAS Obras › Guilherme"
     },
     {
